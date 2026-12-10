@@ -5,8 +5,128 @@
     <link>https://github.com/akihi-cyber/etf-tracker</link>
     <description>每日基金/ETF净值数据与行情分析日报</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:05:55 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:07:16 +0800</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/akihi-cyber/etf-tracker/main/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>基金日报 2026-12-10</title>
+      <link>https://raw.githubusercontent.com/akihi-cyber/etf-tracker/main/data/report_20261210.md</link>
+      <guid isPermaLink="false">report_20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 09:07:00 +0800</pubDate>
+      <description>📊 基金日报 — 2026-12-10（周四） 生成时间：09:07 北京时间 1. 基金今日净值整体表现 今日基金净值整体分化：主动成长与科创风格领涨，量化产品领跌，黄金基金回调，债券基金微涨。 风格 代表基金及表现 解读 A股成长/主动权益 富国核心动力混合C +1.73%（领涨全场）；易方达上证科创50ETF联接C +1.10%；鹏华弘利混合C -0.05% 成长风格内部活跃，科创50联接明显上涨；主动基金涨幅更大，但持仓未披露…</description>
+      <content:encoded>&lt;h2&gt;📊 基金日报 — 2026-12-10（周四）&lt;/h2&gt;
+&lt;p&gt;&lt;em&gt;生成时间：09:07 北京时间&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;1. 基金今日净值整体表现&lt;/h2&gt;
+&lt;p&gt;今日基金净值整体分化：主动成长与科创风格领涨，量化产品领跌，黄金基金回调，债券基金微涨。&lt;/p&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;风格&lt;/th&gt;&lt;th&gt;代表基金及表现&lt;/th&gt;&lt;th&gt;解读&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;A股成长/主动权益&lt;/td&gt;&lt;td&gt;富国核心动力混合C &lt;strong&gt;+1.73%&lt;/strong&gt;（领涨全场）；易方达上证科创50ETF联接C &lt;strong&gt;+1.10%&lt;/strong&gt;；鹏华弘利混合C &lt;strong&gt;-0.05%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;成长风格内部活跃，科创50联接明显上涨；主动基金涨幅更大，但持仓未披露，不能简单归因单一板块。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;量化/中小盘&lt;/td&gt;&lt;td&gt;招商量化精选股票A &lt;strong&gt;-0.80%&lt;/strong&gt;（领跌全场）&lt;/td&gt;&lt;td&gt;量化策略在风格切换或因子波动中回撤，今日表现弱于主动成长。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;宽基指数&lt;/td&gt;&lt;td&gt;易方达中证A500ETF联接C &lt;strong&gt;-0.45%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;与中证A500指数当日 &lt;strong&gt;0.00%&lt;/strong&gt; 背离，可能受净值确认时滞、费用或申赎影响，不宜直接视为指数同步下跌。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;美股QDII&lt;/td&gt;&lt;td&gt;摩根标普500指数(QDII)人民币C &lt;strong&gt;+0.42%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;与标普500当日 &lt;strong&gt;-1.93%&lt;/strong&gt; 明显背离，QDII净值通常存在时滞，且人民币份额受汇率影响，今日净值未充分反映美股下跌。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;黄金&lt;/td&gt;&lt;td&gt;中银上海金ETF联接C &lt;strong&gt;-0.74%&lt;/strong&gt;；华安黄金ETF联接C &lt;strong&gt;-0.63%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;与国际金价 &lt;strong&gt;-0.68%&lt;/strong&gt; 基本一致，金价回落拖累黄金基金。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;债券&lt;/td&gt;&lt;td&gt;景顺长城景颐双利债券C &lt;strong&gt;+0.06%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;微涨，体现防御属性。&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;结论：&lt;/strong&gt; 今日亮点在富国核心动力+1.73%和科创50联接+1.10%；最大拖累为招商量化-0.80%及黄金基金约-0.6%至-0.7%。QDII与A股宽基存在指数与净值背离，需以滞后数据看待。&lt;/p&gt;
+&lt;h2&gt;2. 大盘指数表现与成交量&lt;/h2&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;指数&lt;/th&gt;&lt;th&gt;收盘价&lt;/th&gt;&lt;th&gt;涨跌幅&lt;/th&gt;&lt;th&gt;成交量&lt;/th&gt;&lt;th&gt;量能解读&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;上证科创50&lt;/td&gt;&lt;td&gt;1381.00&lt;/td&gt;&lt;td&gt;+0.00%&lt;/td&gt;&lt;td&gt;0&lt;/td&gt;&lt;td&gt;成交量为0，疑似数据缺失或非正常交易数据，无法判断放量/缩量；但科创50联接基金+1.10%，显示成长局部偏强。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;中证A500&lt;/td&gt;&lt;td&gt;4814.68&lt;/td&gt;&lt;td&gt;+0.00%&lt;/td&gt;&lt;td&gt;0&lt;/td&gt;&lt;td&gt;成交量同样为0，无法量能分析；指数持平与联接基金-0.45%背离，数据参考性有限。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;标普500&lt;/td&gt;&lt;td&gt;7258.07&lt;/td&gt;&lt;td&gt;&lt;strong&gt;-1.93%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;3,087,131,000&lt;/td&gt;&lt;td&gt;跌幅接近2%，成交量绝对规模较大；无历史均量对比不能严格判定“放量”，但高成交配合大跌，显示抛压较重。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;纳斯达克100&lt;/td&gt;&lt;td&gt;26852.44&lt;/td&gt;&lt;td&gt;&lt;strong&gt;-1.88%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;1,496,154,000&lt;/td&gt;&lt;td&gt;科技指数同步大跌，风险偏好回落；高成交量下下跌，短线偏弱。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;恒生科技&lt;/td&gt;&lt;td&gt;3512.87&lt;/td&gt;&lt;td&gt;&lt;strong&gt;-0.29%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;45,081,800,338&lt;/td&gt;&lt;td&gt;跌幅明显小于美股科技，相对抗跌；成交额规模较大，但无基准均量，不能确认异常放量。&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;国际金价&lt;/td&gt;&lt;td&gt;816.77&lt;/td&gt;&lt;td&gt;&lt;strong&gt;-0.68%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;0&lt;/td&gt;&lt;td&gt;成交量为0，无法判断量能；价格下跌说明避险资金未明显流入黄金。&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;联动关系：&lt;/strong&gt; 美股标普500、纳指100分别跌1.93%、1.88%，是今日主要风险源；恒生科技仅跌0.29%，港股科技相对抗跌；A股科创50联接逆势+1.10%，但指数成交量为0，数据可靠性不足；黄金跌0.68%，未体现避险升温。整体呈“美股科技领跌、港股小跌、A股成长局部活跃、黄金回落”的格局。&lt;/p&gt;
+&lt;h2&gt;3. 黄金行情与避险情绪&lt;/h2&gt;
+&lt;p&gt;国际金价今日收于 &lt;strong&gt;816.77&lt;/strong&gt;，下跌 &lt;strong&gt;0.68%&lt;/strong&gt;，成交量为0，量能信息缺失。黄金相关基金同步回落：中银上海金ETF联接C &lt;strong&gt;-0.74%&lt;/strong&gt;、华安黄金ETF联接C &lt;strong&gt;-0.63%&lt;/strong&gt;，与金价跌幅基本印证。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;避险情绪提示：&lt;/strong&gt; 在美股科技指数大跌近2%的背景下，黄金未涨反跌，说明今日避险情绪并未明显升温，或美元、实际利率等因素对金价形成压制。短期黄金偏震荡，避险对冲效果今日未体现。&lt;/p&gt;
+&lt;h2&gt;4. 短期趋势判断（1-2周维度）与调仓建议&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;趋势判断：&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;美股QDII：&lt;/strong&gt; 标普500跌1.93%、纳指100跌1.88%，科技股调整压力较大；QDII净值有时滞，未来1-2周存在补跌风险。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A股成长：&lt;/strong&gt; 科创50联接+1.10%、富国核心动力+1.73%，成长局部活跃；但A股指数成交量为0，量能无法确认，需观察后续是否放量。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;港股科技：&lt;/strong&gt; 恒生科技仅-0.29%，相对抗跌；若美股科技继续下跌，港股科技仍有跟随补跌风险。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;黄金：&lt;/strong&gt; 金价-0.68%，避险未升温，短期中性偏震荡。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;债券：&lt;/strong&gt; 景顺长城景颐双利C +0.06%，可作为底仓防御。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;调仓建议：&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;1. &lt;strong&gt;美股QDII：&lt;/strong&gt; 相对基准低配或分批止盈，避免在美股科技大跌后立即加仓；若仓位较高，可降至组合的10%以内。&lt;/p&gt;
+&lt;p&gt;2. &lt;strong&gt;A股成长：&lt;/strong&gt; 科创50联接、主动成长基金可持有，但不追涨；等待A股成交量数据恢复正常并放量后再考虑加仓。&lt;/p&gt;
+&lt;p&gt;3. &lt;strong&gt;宽基A500：&lt;/strong&gt; 今日净值与指数背离，建议观望，暂不追加。&lt;/p&gt;
+&lt;p&gt;4. &lt;strong&gt;黄金：&lt;/strong&gt; 持有为主，标配5%-10%即可，短期不加仓。&lt;/p&gt;
+&lt;p&gt;5. &lt;strong&gt;债券：&lt;/strong&gt; 保留20%-30%防御仓位，平衡权益波动。&lt;/p&gt;
+&lt;h2&gt;5. 风险提示&lt;/h2&gt;
+&lt;p&gt;本次数据未提供组合最大回撤、波动率及持仓结构，&lt;strong&gt;无法量化当前组合风险水平&lt;/strong&gt;。从单日数据看，美股标普500和纳指100跌幅均接近2%，黄金跌0.68%，权益类波动上升；QDII净值存在滞后补跌风险。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;风控建议：&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;检查美股QDII与A股成长基金合计敞口，避免单一风格过度集中。&lt;/li&gt;
+&lt;li&gt;设定组合回撤阈值，例如组合最大回撤超过10%时主动降仓。&lt;/li&gt;
+&lt;li&gt;对单日跌幅超过2%的资产不急于抄底，分批操作。&lt;/li&gt;
+&lt;li&gt;注意数据风险：科创50、中证A500及国际金价成交量为0，疑似数据缺失，不宜据此判断流动性或放量。&lt;/li&gt;
+&lt;li&gt;保留债券和现金仓位，以应对美股科技调整向A股、港股传导的风险。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;h3&gt;📈 大盘行情&lt;/h3&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;指数&lt;/th&gt;&lt;th&gt;代码&lt;/th&gt;&lt;th&gt;收盘价&lt;/th&gt;&lt;th&gt;涨跌幅&lt;/th&gt;&lt;th&gt;成交量&lt;/th&gt;&lt;th&gt;数据源&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;上证科创50&lt;/td&gt;&lt;td&gt;&lt;code&gt;000688&lt;/code&gt;&lt;/td&gt;&lt;td&gt;1381.00&lt;/td&gt;&lt;td&gt;🟢 +0.00%&lt;/td&gt;&lt;td&gt;—&lt;/td&gt;&lt;td&gt;📡 eastmoney-index-hq&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;中证A500&lt;/td&gt;&lt;td&gt;&lt;code&gt;000510&lt;/code&gt;&lt;/td&gt;&lt;td&gt;4814.68&lt;/td&gt;&lt;td&gt;🟢 +0.00%&lt;/td&gt;&lt;td&gt;—&lt;/td&gt;&lt;td&gt;📡 eastmoney-index-hq&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;标普500&lt;/td&gt;&lt;td&gt;&lt;code&gt;^GSPC&lt;/code&gt;&lt;/td&gt;&lt;td&gt;7258.07&lt;/td&gt;&lt;td&gt;🔴 -1.93%&lt;/td&gt;&lt;td&gt;30.87亿&lt;/td&gt;&lt;td&gt;🌍 yahoo-finance&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;纳斯达克100&lt;/td&gt;&lt;td&gt;&lt;code&gt;^NDX&lt;/code&gt;&lt;/td&gt;&lt;td&gt;26852.44&lt;/td&gt;&lt;td&gt;🔴 -1.88%&lt;/td&gt;&lt;td&gt;14.96亿&lt;/td&gt;&lt;td&gt;🌍 yahoo-finance&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;恒生科技&lt;/td&gt;&lt;td&gt;&lt;code&gt;^HSTECH&lt;/code&gt;&lt;/td&gt;&lt;td&gt;3512.87&lt;/td&gt;&lt;td&gt;🔴 -0.29%&lt;/td&gt;&lt;td&gt;450.82亿&lt;/td&gt;&lt;td&gt;🌐 tencent-finance&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;国际金价(¥/克)&lt;/td&gt;&lt;td&gt;&lt;code&gt;XAU&lt;/code&gt;&lt;/td&gt;&lt;td&gt;816.77&lt;/td&gt;&lt;td&gt;🔴 -0.68%&lt;/td&gt;&lt;td&gt;—&lt;/td&gt;&lt;td&gt;❓ gold-api+sina&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;hr /&gt;
+&lt;h3&gt;📋 今日净值&lt;/h3&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;基金&lt;/th&gt;&lt;th&gt;代码&lt;/th&gt;&lt;th&gt;单位净值&lt;/th&gt;&lt;th&gt;日涨跌幅&lt;/th&gt;&lt;th&gt;对应指数&lt;/th&gt;&lt;th&gt;数据源&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;鹏华弘利混合C&lt;/td&gt;&lt;td&gt;&lt;code&gt;001123&lt;/code&gt;&lt;/td&gt;&lt;td&gt;1.8206&lt;/td&gt;&lt;td&gt;🔴 -0.05%&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;招商量化精选股票A&lt;/td&gt;&lt;td&gt;&lt;code&gt;001917&lt;/code&gt;&lt;/td&gt;&lt;td&gt;3.0769&lt;/td&gt;&lt;td&gt;🔴 -0.80%&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;中银上海金ETF联接C&lt;/td&gt;&lt;td&gt;&lt;code&gt;009478&lt;/code&gt;&lt;/td&gt;&lt;td&gt;1.7916&lt;/td&gt;&lt;td&gt;🔴 -0.74%&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;易方达中证A500ETF联接C&lt;/td&gt;&lt;td&gt;&lt;code&gt;022460&lt;/code&gt;&lt;/td&gt;&lt;td&gt;1.0775&lt;/td&gt;&lt;td&gt;🔴 -0.45%&lt;/td&gt;&lt;td&gt;中证A500&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;摩根标普500指数(QDII)人民币C&lt;/td&gt;&lt;td&gt;&lt;code&gt;019305&lt;/code&gt;&lt;/td&gt;&lt;td&gt;1.5879&lt;/td&gt;&lt;td&gt;🟢 +0.42%&lt;/td&gt;&lt;td&gt;标普500&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;易方达上证科创50ETF联接C&lt;/td&gt;&lt;td&gt;&lt;code&gt;011609&lt;/code&gt;&lt;/td&gt;&lt;td&gt;1.0783&lt;/td&gt;&lt;td&gt;🟢 +1.10%&lt;/td&gt;&lt;td&gt;上证科创50&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;景顺长城景颐双利债券C&lt;/td&gt;&lt;td&gt;&lt;code&gt;000386&lt;/code&gt;&lt;/td&gt;&lt;td&gt;1.7420&lt;/td&gt;&lt;td&gt;🟢 +0.06%&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;富国核心动力混合C&lt;/td&gt;&lt;td&gt;&lt;code&gt;026711&lt;/code&gt;&lt;/td&gt;&lt;td&gt;0.7716&lt;/td&gt;&lt;td&gt;🟢 +1.73%&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;华安黄金ETF联接C&lt;/td&gt;&lt;td&gt;&lt;code&gt;000217&lt;/code&gt;&lt;/td&gt;&lt;td&gt;2.7085&lt;/td&gt;&lt;td&gt;🔴 -0.63%&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;hr /&gt;
+&lt;h3&gt;ℹ️ 各基金详情&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;鹏华弘利混合C&lt;/strong&gt;（&lt;code&gt;001123&lt;/code&gt;）&lt;/li&gt;
+&lt;li&gt;单位净值：&lt;strong&gt;1.8206&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;累计净值：&lt;strong&gt;1.9014&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;日涨跌幅：&lt;strong&gt;-0.05%&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;招商量化精选股票A&lt;/strong&gt;（&lt;code&gt;001917&lt;/code&gt;）&lt;/li&gt;
+&lt;li&gt;单位净值：&lt;strong&gt;3.0769&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;累计净值：&lt;strong&gt;3.1469&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;日涨跌幅：&lt;strong&gt;-0.80%&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;中银上海金ETF联接C&lt;/strong&gt;（&lt;code&gt;009478&lt;/code&gt;）&lt;/li&gt;
+&lt;li&gt;单位净值：&lt;strong&gt;1.7916&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;累计净值：&lt;strong&gt;1.7916&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;日涨跌幅：&lt;strong&gt;-0.74%&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;易方达中证A500ETF联接C&lt;/strong&gt;（&lt;code&gt;022460&lt;/code&gt;）&lt;/li&gt;
+&lt;li&gt;单位净值：&lt;strong&gt;1.0775&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;累计净值：&lt;strong&gt;1.0775&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;日涨跌幅：&lt;strong&gt;-0.45%&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
+&lt;li&gt;对应指数：中证A500 🟢 +0.00%&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;摩根标普500指数(QDII)人民币C&lt;/strong&gt;（&lt;code&gt;019305&lt;/code&gt;）&lt;/li&gt;
+&lt;li&gt;单位净值：&lt;strong&gt;1.5879&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;累计净值：&lt;strong&gt;1.5879&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;日涨跌幅：&lt;strong&gt;+0.42%&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
+&lt;li&gt;对应指数：标普500 🔴 -1.93%&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;易方达上证科创50ETF联接C&lt;/strong&gt;（&lt;code&gt;011609&lt;/code&gt;）&lt;/li&gt;
+&lt;li&gt;单位净值：&lt;strong&gt;1.0783&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;累计净值：&lt;strong&gt;1.0783&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;日涨跌幅：&lt;strong&gt;+1.10%&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
+&lt;li&gt;对应指数：上证科创50 🟢 +0.00%&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;景顺长城景颐双利债券C&lt;/strong&gt;（&lt;code&gt;000386&lt;/code&gt;）&lt;/li&gt;
+&lt;li&gt;单位净值：&lt;strong&gt;1.7420&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;累计净值：&lt;strong&gt;2.0190&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;日涨跌幅：&lt;strong&gt;+0.06%&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;富国核心动力混合C&lt;/strong&gt;（&lt;code&gt;026711&lt;/code&gt;）&lt;/li&gt;
+&lt;li&gt;单位净值：&lt;strong&gt;0.7716&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;累计净值：&lt;strong&gt;0.7716&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;日涨跌幅：&lt;strong&gt;+1.73%&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;华安黄金ETF联接C&lt;/strong&gt;（&lt;code&gt;000217&lt;/code&gt;）&lt;/li&gt;
+&lt;li&gt;单位净值：&lt;strong&gt;2.7085&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;累计净值：&lt;strong&gt;2.7085&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;日涨跌幅：&lt;strong&gt;-0.63%&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;🔄 &lt;em&gt;由 ETF-Tracker 自动生成 · 2026-12-10 09:07 CST&lt;/em&gt;&lt;/p&gt;</content:encoded>
+    </item>
     <item>
       <title>基金日报 2026-12-09</title>
       <link>https://raw.githubusercontent.com/akihi-cyber/etf-tracker/main/data/report_20261209.md</link>
@@ -6560,148 +6680,6 @@
 &lt;/ul&gt;
 &lt;hr /&gt;
 &lt;p&gt;🔄 &lt;em&gt;由 ETF-Tracker 自动生成 · 2026-09-29 02:19 CST&lt;/em&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>基金日报 2026-09-25</title>
-      <link>https://raw.githubusercontent.com/akihi-cyber/etf-tracker/main/data/report_20260925.md</link>
-      <guid isPermaLink="false">report_20260925</guid>
-      <pubDate>Fri, 25 Sep 2026 23:34:00 +0800</pubDate>
-      <description>📊 基金日报 — 2026-09-25（周五） 生成时间：23:34 北京时间 1. 基金今日净值整体表现 今日 9 只基金全部下跌，平均日涨跌幅约 -1.33%，整体偏弱。 风格 基金 代码 净值 日涨跌幅 简评 A股成长 富国核心动力混合C 026711 0.9666 -3.12% 今日领跌，波动显著高于宽基 A股成长 易方达上证科创50ETF联接C 011609 1.2507 -2.20% 跟随科创50 -2.35%，成长风格承…</description>
-      <content:encoded>&lt;h2&gt;📊 基金日报 — 2026-09-25（周五）&lt;/h2&gt;
-&lt;p&gt;&lt;em&gt;生成时间：23:34 北京时间&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;1. 基金今日净值整体表现&lt;/h2&gt;
-&lt;p&gt;今日 9 只基金全部下跌，平均日涨跌幅约 &lt;strong&gt;-1.33%&lt;/strong&gt;，整体偏弱。&lt;/p&gt;
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;风格&lt;/th&gt;&lt;th&gt;基金&lt;/th&gt;&lt;th&gt;代码&lt;/th&gt;&lt;th&gt;净值&lt;/th&gt;&lt;th&gt;日涨跌幅&lt;/th&gt;&lt;th&gt;简评&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;A股成长&lt;/td&gt;&lt;td&gt;富国核心动力混合C&lt;/td&gt;&lt;td&gt;026711&lt;/td&gt;&lt;td&gt;0.9666&lt;/td&gt;&lt;td&gt;&lt;strong&gt;-3.12%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;今日领跌，波动显著高于宽基&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;A股成长&lt;/td&gt;&lt;td&gt;易方达上证科创50ETF联接C&lt;/td&gt;&lt;td&gt;011609&lt;/td&gt;&lt;td&gt;1.2507&lt;/td&gt;&lt;td&gt;&lt;strong&gt;-2.20%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;跟随科创50 -2.35%，成长风格承压&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;A股成长&lt;/td&gt;&lt;td&gt;招商量化精选股票A&lt;/td&gt;&lt;td&gt;001917&lt;/td&gt;&lt;td&gt;3.5255&lt;/td&gt;&lt;td&gt;-1.57%&lt;/td&gt;&lt;td&gt;量化选股随A股调整&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;宽基指数&lt;/td&gt;&lt;td&gt;易方达中证A500ETF联接C&lt;/td&gt;&lt;td&gt;022460&lt;/td&gt;&lt;td&gt;1.2157&lt;/td&gt;&lt;td&gt;-1.85%&lt;/td&gt;&lt;td&gt;跟踪中证A500 -1.97%，联动明显&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;美股QDII&lt;/td&gt;&lt;td&gt;摩根标普500指数(QDII)人民币C&lt;/td&gt;&lt;td&gt;019305&lt;/td&gt;&lt;td&gt;1.6894&lt;/td&gt;&lt;td&gt;-0.71%&lt;/td&gt;&lt;td&gt;与标普500 +0.99%、纳指 +3.12%背离，或因净值滞后、汇率、时差&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;黄金&lt;/td&gt;&lt;td&gt;中银上海金ETF联接C&lt;/td&gt;&lt;td&gt;009478&lt;/td&gt;&lt;td&gt;2.0432&lt;/td&gt;&lt;td&gt;-1.13%&lt;/td&gt;&lt;td&gt;国际金价 +0.28%，国内黄金基金未同步&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;黄金&lt;/td&gt;&lt;td&gt;华安黄金ETF联接C&lt;/td&gt;&lt;td&gt;000217&lt;/td&gt;&lt;td&gt;3.1128&lt;/td&gt;&lt;td&gt;-0.87%&lt;/td&gt;&lt;td&gt;同上，黄金基金回调&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;债券/稳健&lt;/td&gt;&lt;td&gt;景顺长城景颐双利债券C&lt;/td&gt;&lt;td&gt;000386&lt;/td&gt;&lt;td&gt;1.7930&lt;/td&gt;&lt;td&gt;-0.28%&lt;/td&gt;&lt;td&gt;相对抗跌，但含权部分受股市拖累&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;混合/稳健&lt;/td&gt;&lt;td&gt;鹏华弘利混合C&lt;/td&gt;&lt;td&gt;001123&lt;/td&gt;&lt;td&gt;1.8440&lt;/td&gt;&lt;td&gt;-0.24%&lt;/td&gt;&lt;td&gt;今日最抗跌&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;p&gt;&lt;strong&gt;结论：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;领跌：富国核心动力混合C &lt;strong&gt;-3.12%&lt;/strong&gt;，其次科创50联接 &lt;strong&gt;-2.20%&lt;/strong&gt;、中证A500联接 &lt;strong&gt;-1.85%&lt;/strong&gt;。&lt;/li&gt;
-&lt;li&gt;相对抗跌：鹏华弘利混合C &lt;strong&gt;-0.24%&lt;/strong&gt;、景顺双利债券C &lt;strong&gt;-0.28%&lt;/strong&gt;、摩根标普500 QDII &lt;strong&gt;-0.71%&lt;/strong&gt;。&lt;/li&gt;
-&lt;li&gt;A股成长和宽基是今日主要拖累；债券和稳健混合体现防御性；美股QDII与黄金基金存在滞后或汇率扰动。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;2. 大盘指数表现与成交量&lt;/h2&gt;
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;指数&lt;/th&gt;&lt;th&gt;收盘价&lt;/th&gt;&lt;th&gt;涨跌幅&lt;/th&gt;&lt;th&gt;成交量&lt;/th&gt;&lt;th&gt;解读&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;上证科创50&lt;/td&gt;&lt;td&gt;1621.87&lt;/td&gt;&lt;td&gt;&lt;strong&gt;-2.35%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;69,988,049,489（约699.9亿）&lt;/td&gt;&lt;td&gt;A股主要指数中跌幅最大，成交活跃，偏放量下跌，成长板块抛压明显&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;中证A500&lt;/td&gt;&lt;td&gt;5486.01&lt;/td&gt;&lt;td&gt;&lt;strong&gt;-1.97%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;522,239,049,955（约5222.4亿）&lt;/td&gt;&lt;td&gt;宽基普跌且成交额高，显示市场整体调整、资金分歧加大&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;标普500&lt;/td&gt;&lt;td&gt;7726.07&lt;/td&gt;&lt;td&gt;&lt;strong&gt;+0.99%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;803,050,811（约8.03亿）&lt;/td&gt;&lt;td&gt;美股上涨，风险偏好偏强；成交量口径与A股不同，不宜直接对比&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;纳斯达克100&lt;/td&gt;&lt;td&gt;30569.93&lt;/td&gt;&lt;td&gt;&lt;strong&gt;+3.12%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;386,035,278（约3.86亿）&lt;/td&gt;&lt;td&gt;今日最强指数，科技股强势，全球科技情绪偏多&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;恒生科技&lt;/td&gt;&lt;td&gt;4318.17&lt;/td&gt;&lt;td&gt;&lt;strong&gt;+0.15%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;21,103,090,821（约211.0亿）&lt;/td&gt;&lt;td&gt;微涨，未跟随A股下跌，港股科技表现相对有韧性&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;国际金价&lt;/td&gt;&lt;td&gt;924.83&lt;/td&gt;&lt;td&gt;&lt;strong&gt;+0.28%&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;0&lt;/td&gt;&lt;td&gt;微涨，无成交量数据，避险需求未显著升温&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;p&gt;&lt;strong&gt;联动关系：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;A股：科创50 &lt;strong&gt;-2.35%&lt;/strong&gt;、中证A500 &lt;strong&gt;-1.97%&lt;/strong&gt;，跌幅较大且成交活跃，属于风险偏好收缩下的调整。&lt;/li&gt;
-&lt;li&gt;美股：标普500 &lt;strong&gt;+0.99%&lt;/strong&gt;、纳指 &lt;strong&gt;+3.12%&lt;/strong&gt;，科技股强势，与A股成长形成明显背离。&lt;/li&gt;
-&lt;li&gt;港股：恒生科技 &lt;strong&gt;+0.15%&lt;/strong&gt;，未跟随A股下跌，可能受美股科技走强支撑。&lt;/li&gt;
-&lt;li&gt;黄金：国际金价 &lt;strong&gt;+0.28%&lt;/strong&gt;，仅微涨，与美股同涨，说明当前避险情绪并不极端。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;3. 黄金行情与避险情绪&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;国际金价今日收于 &lt;strong&gt;924.83&lt;/strong&gt;，日涨幅 &lt;strong&gt;+0.28%&lt;/strong&gt;，成交量为 &lt;strong&gt;0&lt;/strong&gt;，无有效量能参考。&lt;/li&gt;
-&lt;li&gt;黄金相关基金：&lt;/li&gt;
-&lt;li&gt;中银上海金ETF联接C：&lt;strong&gt;-1.13%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;华安黄金ETF联接C：&lt;strong&gt;-0.87%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;国际金价微涨，但国内黄金基金下跌，出现明显背离。可能原因包括：人民币汇率变动、国内金价溢价回落、基金净值披露时滞或费用影响。&lt;/li&gt;
-&lt;li&gt;避险情绪判断：纳指 &lt;strong&gt;+3.12%&lt;/strong&gt;、标普500 &lt;strong&gt;+0.99%&lt;/strong&gt;，风险资产强势；国际金价仅 &lt;strong&gt;+0.28%&lt;/strong&gt;，未出现大幅避险买盘。当前市场避险情绪偏低，黄金更多是震荡而非趋势性避险上涨。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;4. 短期趋势判断（1-2周维度）与调仓建议&lt;/h2&gt;
-&lt;h3&gt;趋势判断&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;A股成长/宽基：偏弱。&lt;/strong&gt; 科创50 &lt;strong&gt;-2.35%&lt;/strong&gt;、中证A500 &lt;strong&gt;-1.97%&lt;/strong&gt;，成交活跃，短期仍有震荡下探可能。若后续缩量止跌，才可视为企稳信号。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;美股QDII：偏强。&lt;/strong&gt; 纳指 &lt;strong&gt;+3.12%&lt;/strong&gt;、标普500 &lt;strong&gt;+0.99%&lt;/strong&gt;，短线趋势偏多。但QDII净值滞后，摩根标普500 QDII今日仍跌 &lt;strong&gt;-0.71%&lt;/strong&gt;，需等待净值修复。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;港股：中性。&lt;/strong&gt; 恒生科技 &lt;strong&gt;+0.15%&lt;/strong&gt;，未跟随A股大跌，短期偏震荡。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;黄金：中性。&lt;/strong&gt; 国际金价 &lt;strong&gt;+0.28%&lt;/strong&gt;，国内黄金基金回调，短期方向不强。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;债券：防御。&lt;/strong&gt; 景顺双利债券C &lt;strong&gt;-0.28%&lt;/strong&gt;，波动明显小于权益，适合作为底仓。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;调仓建议&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;减仓/观望：&lt;/strong&gt; 富国核心动力混合C &lt;strong&gt;-3.12%&lt;/strong&gt;、科创50联接 &lt;strong&gt;-2.20%&lt;/strong&gt;，短期波动大且趋势弱，不宜急于补仓。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;宽基定投：&lt;/strong&gt; 中证A500联接 &lt;strong&gt;-1.85%&lt;/strong&gt; 可小额定投，但单日不加大仓位，等待缩量企稳。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;美股QDII：&lt;/strong&gt; 摩根标普500 QDII &lt;strong&gt;-0.71%&lt;/strong&gt; 可继续持有，但注意溢价和汇率风险，不追高。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;黄金：&lt;/strong&gt; 维持 &lt;strong&gt;5%-10%&lt;/strong&gt; 左右配置即可，国内黄金基金回调不恐慌加仓。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;债券/现金：&lt;/strong&gt; 建议提高至 &lt;strong&gt;40%-50%&lt;/strong&gt;，权益总仓位控制在 &lt;strong&gt;50%以内&lt;/strong&gt;，以应对A股高波动。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;5. 风险提示&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;本次数据未提供最大回撤和波动率，无法量化组合风险水平。以下以单日涨跌幅和成交活跃度作代理判断。&lt;/li&gt;
-&lt;li&gt;高波动品种：&lt;/li&gt;
-&lt;li&gt;富国核心动力混合C：&lt;strong&gt;-3.12%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;易方达上证科创50ETF联接C：&lt;strong&gt;-2.20%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;易方达中证A500ETF联接C：&lt;strong&gt;-1.85%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;低波动品种：&lt;/li&gt;
-&lt;li&gt;景顺长城景颐双利债券C：&lt;strong&gt;-0.28%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;鹏华弘利混合C：&lt;strong&gt;-0.24%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;若组合集中于A股成长和宽基，当前短期回撤风险偏高；若债券、现金、黄金占比不足，防御性较弱。&lt;/li&gt;
-&lt;li&gt;风控建议：单一基金仓位不宜超过 &lt;strong&gt;20%&lt;/strong&gt;，权益总仓位建议不超过 &lt;strong&gt;50%&lt;/strong&gt;，设置 &lt;strong&gt;5%-8%&lt;/strong&gt; 回撤警戒线；关注人民币汇率、美股科技回调风险及A股成交量变化。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;h3&gt;📈 大盘行情&lt;/h3&gt;
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;指数&lt;/th&gt;&lt;th&gt;代码&lt;/th&gt;&lt;th&gt;收盘价&lt;/th&gt;&lt;th&gt;涨跌幅&lt;/th&gt;&lt;th&gt;成交量&lt;/th&gt;&lt;th&gt;数据源&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;上证科创50&lt;/td&gt;&lt;td&gt;&lt;code&gt;000688&lt;/code&gt;&lt;/td&gt;&lt;td&gt;1621.87&lt;/td&gt;&lt;td&gt;🔴 -2.35%&lt;/td&gt;&lt;td&gt;699.88亿&lt;/td&gt;&lt;td&gt;📡 eastmoney-index-hq&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;中证A500&lt;/td&gt;&lt;td&gt;&lt;code&gt;000510&lt;/code&gt;&lt;/td&gt;&lt;td&gt;5486.01&lt;/td&gt;&lt;td&gt;🔴 -1.97%&lt;/td&gt;&lt;td&gt;5222.39亿&lt;/td&gt;&lt;td&gt;📡 eastmoney-index-hq&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;标普500&lt;/td&gt;&lt;td&gt;&lt;code&gt;^GSPC&lt;/code&gt;&lt;/td&gt;&lt;td&gt;7726.07&lt;/td&gt;&lt;td&gt;🟢 +0.99%&lt;/td&gt;&lt;td&gt;8.03亿&lt;/td&gt;&lt;td&gt;🌍 yahoo-finance&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;纳斯达克100&lt;/td&gt;&lt;td&gt;&lt;code&gt;^NDX&lt;/code&gt;&lt;/td&gt;&lt;td&gt;30569.93&lt;/td&gt;&lt;td&gt;🟢 +3.12%&lt;/td&gt;&lt;td&gt;3.86亿&lt;/td&gt;&lt;td&gt;🌍 yahoo-finance&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;恒生科技&lt;/td&gt;&lt;td&gt;&lt;code&gt;^HSTECH&lt;/code&gt;&lt;/td&gt;&lt;td&gt;4318.17&lt;/td&gt;&lt;td&gt;🟢 +0.15%&lt;/td&gt;&lt;td&gt;211.03亿&lt;/td&gt;&lt;td&gt;🌐 tencent-finance&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;国际金价(¥/克)&lt;/td&gt;&lt;td&gt;&lt;code&gt;XAU&lt;/code&gt;&lt;/td&gt;&lt;td&gt;924.83&lt;/td&gt;&lt;td&gt;🟢 +0.28%&lt;/td&gt;&lt;td&gt;—&lt;/td&gt;&lt;td&gt;❓ gold-api+sina&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;hr /&gt;
-&lt;h3&gt;📋 今日净值&lt;/h3&gt;
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;基金&lt;/th&gt;&lt;th&gt;代码&lt;/th&gt;&lt;th&gt;单位净值&lt;/th&gt;&lt;th&gt;日涨跌幅&lt;/th&gt;&lt;th&gt;对应指数&lt;/th&gt;&lt;th&gt;数据源&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;鹏华弘利混合C&lt;/td&gt;&lt;td&gt;&lt;code&gt;001123&lt;/code&gt;&lt;/td&gt;&lt;td&gt;1.8440&lt;/td&gt;&lt;td&gt;🔴 -0.24%&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;招商量化精选股票A&lt;/td&gt;&lt;td&gt;&lt;code&gt;001917&lt;/code&gt;&lt;/td&gt;&lt;td&gt;3.5255&lt;/td&gt;&lt;td&gt;🔴 -1.57%&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;中银上海金ETF联接C&lt;/td&gt;&lt;td&gt;&lt;code&gt;009478&lt;/code&gt;&lt;/td&gt;&lt;td&gt;2.0432&lt;/td&gt;&lt;td&gt;🔴 -1.13%&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;易方达中证A500ETF联接C&lt;/td&gt;&lt;td&gt;&lt;code&gt;022460&lt;/code&gt;&lt;/td&gt;&lt;td&gt;1.2157&lt;/td&gt;&lt;td&gt;🔴 -1.85%&lt;/td&gt;&lt;td&gt;中证A500&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;摩根标普500指数(QDII)人民币C&lt;/td&gt;&lt;td&gt;&lt;code&gt;019305&lt;/code&gt;&lt;/td&gt;&lt;td&gt;1.6894&lt;/td&gt;&lt;td&gt;🔴 -0.71%&lt;/td&gt;&lt;td&gt;标普500&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;易方达上证科创50ETF联接C&lt;/td&gt;&lt;td&gt;&lt;code&gt;011609&lt;/code&gt;&lt;/td&gt;&lt;td&gt;1.2507&lt;/td&gt;&lt;td&gt;🔴 -2.20%&lt;/td&gt;&lt;td&gt;上证科创50&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;景顺长城景颐双利债券C&lt;/td&gt;&lt;td&gt;&lt;code&gt;000386&lt;/code&gt;&lt;/td&gt;&lt;td&gt;1.7930&lt;/td&gt;&lt;td&gt;🔴 -0.28%&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;富国核心动力混合C&lt;/td&gt;&lt;td&gt;&lt;code&gt;026711&lt;/code&gt;&lt;/td&gt;&lt;td&gt;0.9666&lt;/td&gt;&lt;td&gt;🔴 -3.12%&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;华安黄金ETF联接C&lt;/td&gt;&lt;td&gt;&lt;code&gt;000217&lt;/code&gt;&lt;/td&gt;&lt;td&gt;3.1128&lt;/td&gt;&lt;td&gt;🔴 -0.87%&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;📡 eastmoney-lsjz&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;hr /&gt;
-&lt;h3&gt;ℹ️ 各基金详情&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;鹏华弘利混合C&lt;/strong&gt;（&lt;code&gt;001123&lt;/code&gt;）&lt;/li&gt;
-&lt;li&gt;单位净值：&lt;strong&gt;1.8440&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;累计净值：&lt;strong&gt;1.9248&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;日涨跌幅：&lt;strong&gt;-0.24%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;招商量化精选股票A&lt;/strong&gt;（&lt;code&gt;001917&lt;/code&gt;）&lt;/li&gt;
-&lt;li&gt;单位净值：&lt;strong&gt;3.5255&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;累计净值：&lt;strong&gt;3.5955&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;日涨跌幅：&lt;strong&gt;-1.57%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;中银上海金ETF联接C&lt;/strong&gt;（&lt;code&gt;009478&lt;/code&gt;）&lt;/li&gt;
-&lt;li&gt;单位净值：&lt;strong&gt;2.0432&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;累计净值：&lt;strong&gt;2.0432&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;日涨跌幅：&lt;strong&gt;-1.13%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;易方达中证A500ETF联接C&lt;/strong&gt;（&lt;code&gt;022460&lt;/code&gt;）&lt;/li&gt;
-&lt;li&gt;单位净值：&lt;strong&gt;1.2157&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;累计净值：&lt;strong&gt;1.2157&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;日涨跌幅：&lt;strong&gt;-1.85%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
-&lt;li&gt;对应指数：中证A500 🔴 -1.97%&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;摩根标普500指数(QDII)人民币C&lt;/strong&gt;（&lt;code&gt;019305&lt;/code&gt;）&lt;/li&gt;
-&lt;li&gt;单位净值：&lt;strong&gt;1.6894&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;累计净值：&lt;strong&gt;1.6894&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;日涨跌幅：&lt;strong&gt;-0.71%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
-&lt;li&gt;对应指数：标普500 🟢 +0.99%&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;易方达上证科创50ETF联接C&lt;/strong&gt;（&lt;code&gt;011609&lt;/code&gt;）&lt;/li&gt;
-&lt;li&gt;单位净值：&lt;strong&gt;1.2507&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;累计净值：&lt;strong&gt;1.2507&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;日涨跌幅：&lt;strong&gt;-2.20%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
-&lt;li&gt;对应指数：上证科创50 🔴 -2.35%&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;景顺长城景颐双利债券C&lt;/strong&gt;（&lt;code&gt;000386&lt;/code&gt;）&lt;/li&gt;
-&lt;li&gt;单位净值：&lt;strong&gt;1.7930&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;累计净值：&lt;strong&gt;2.0700&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;日涨跌幅：&lt;strong&gt;-0.28%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;富国核心动力混合C&lt;/strong&gt;（&lt;code&gt;026711&lt;/code&gt;）&lt;/li&gt;
-&lt;li&gt;单位净值：&lt;strong&gt;0.9666&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;累计净值：&lt;strong&gt;0.9666&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;日涨跌幅：&lt;strong&gt;-3.12%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
-&lt;/ul&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;华安黄金ETF联接C&lt;/strong&gt;（&lt;code&gt;000217&lt;/code&gt;）&lt;/li&gt;
-&lt;li&gt;单位净值：&lt;strong&gt;3.1128&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;累计净值：&lt;strong&gt;3.1128&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;日涨跌幅：&lt;strong&gt;-0.87%&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;数据来源：eastmoney-lsjz&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;🔄 &lt;em&gt;由 ETF-Tracker 自动生成 · 2026-09-25 23:34 CST&lt;/em&gt;&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
